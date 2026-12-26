@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Неочевидне про перманент</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="5 порад майстрам, які тільки починають">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Неочевидне про перманент">
+<meta property="og:description" content="5 порад майстрам, які тільки починають">
+<meta property="og:image" content="https://kateme-pm.github.io/start/img/og.jpg">
+<style>
+@font-face{font-family:"Plex Mono K";font-weight:300;font-display:swap;src:url(fonts/cyrillic-300.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Plex Mono K";font-weight:400;font-display:swap;src:url(fonts/cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Plex Mono K";font-weight:300;font-display:swap;src:url(fonts/latin-300.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Plex Mono K";font-weight:400;font-display:swap;src:url(fonts/latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+:root{color-scheme:light;--u:calc(100vw/1080);--x:calc(72*var(--u));--h:calc(112*var(--u));--body:max(16px,calc(46*var(--u)));--small:max(13px,calc(34*var(--u)));--b:#370101}
+*{box-sizing:border-box;min-width:0;border-radius:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#000;font:300 var(--body)/1.27 "Plex Mono K",ui-monospace,monospace;letter-spacing:-.06em;word-spacing:-.14em;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,p,dl,dd,dt,ul{margin:0;padding:0;font-weight:300}
+h2{font-weight:400;font-size:var(--h);line-height:.94;letter-spacing:-.105em;word-spacing:-.2em}
+a{color:inherit;text-decoration:none}
+section{position:relative;overflow:clip}
+.top{display:flex;justify-content:space-between;font-size:var(--small);line-height:1.3;letter-spacing:-.04em}
+.txt{display:grid;gap:.9em;text-wrap:pretty}
+.b{color:var(--b)}
+.price{font-weight:400;font-size:calc(104*var(--u));line-height:1;letter-spacing:-.1em;word-spacing:-.2em}
+.btn{display:flex;align-items:center;justify-content:center;min-height:max(52px,calc(136*var(--u)));background:var(--b);color:#fff;font-weight:400;font-size:max(17px,calc(50*var(--u)));letter-spacing:-.08em;padding:0 1em .15em;transition:background .25s,color .25s}
+.btn.w{background:#fff;color:var(--b)}
+@media(hover:hover){.btn:hover{background:#000;color:#fff}}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(min-width:800px){
+:root{--u:min(.62px,calc(100vw/2300));--x:clamp(40px,5vw,96px);--h:clamp(46px,5.4vw,92px);--body:clamp(17px,1.45vw,22px);--small:14px}
+.price{font-size:clamp(48px,5vw,84px)}
+.btn{min-height:68px;font-size:21px;max-width:460px}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+.hero{--k:var(--u);display:flex;flex-direction:column;height:100svh;min-height:calc(1700*var(--u));max-height:calc(2700*var(--u))}
+.ht{position:relative;flex:none;height:calc(790*var(--k))}
+.ht p{position:absolute;left:calc(72*var(--k));top:calc(78*var(--k));font-size:var(--small);line-height:1.3;letter-spacing:-.04em}
+.ht h1 span{position:absolute;white-space:nowrap;line-height:1;font-weight:400}
+.big{left:calc(58*var(--k));top:calc(213*var(--k));font-size:calc(193*var(--k));letter-spacing:-.108em;color:var(--b);transform:scaleY(2.4);transform-origin:0 0}
+.sm{left:calc(68*var(--k));top:calc(660*var(--k));font-size:calc(70*var(--k));letter-spacing:-.1em;word-spacing:-.22em}
+.hp{position:relative;flex:1}
+.hp img{position:absolute;inset:0;object-position:50% 12%}
+.hp a{position:absolute;right:var(--x);bottom:calc(60*var(--u));color:#fff;font-size:var(--small);padding:.6em 0;letter-spacing:-.04em}
+.js .big{animation:str 1.5s .25s cubic-bezier(.2,.8,.15,1) both}
+@keyframes str{from{transform:translateY(calc(236*var(--k))) scaleY(1)}to{transform:scaleY(2.4)}}
+@media(min-width:800px){
+.hero{--k:min(calc(56vw/1080),calc(100svh/1000));display:grid;grid-template-columns:58fr 42fr;align-items:center;min-height:560px;max-height:none}
+.ht{height:calc(860*var(--k))}
+.ht p{font-size:clamp(15px,1.3vw,20px)}
+.hp{height:100%}
+.hp img{object-position:50% 20%}
+}
+</style>
+<section class="hero" id="top">
+<div class="ht">
+<p>5 порад майстрам,<br>які тільки починають</p>
+<h1><span class="big">неочевидне</span> <span class="sm">про перманент</span></h1>
+</div>
+<div class="hp"><img src="img/katia-start.jpg" width="1500" height="2150" alt="Катя сидить біля білої цегляної стіни"><a href="#katia">[ гортайте вниз ]</a></div>
+</section>
+
+<style>
+.me .ph{width:66.7%;margin-left:auto;aspect-ratio:2/3}
+.me .in{padding:calc(76*var(--u)) var(--x) calc(130*var(--u))}
+.me dl{margin:calc(120*var(--u)) 0 calc(56*var(--u));border-bottom:1px solid #000}
+.me dl div{display:grid;grid-template-columns:33% 1fr;align-items:baseline;border-top:1px solid #000;padding:calc(30*var(--u)) 0 calc(38*var(--u))}
+.me dt{font-weight:400;font-size:calc(84*var(--u));line-height:1;letter-spacing:-.1em;color:var(--b)}
+@media(min-width:800px){
+.me{display:grid;grid-template-columns:1fr 42%;min-height:100vh}
+.me .ph{order:2;width:100%;height:100%;aspect-ratio:auto;min-height:100vh}
+.me .in{padding:96px var(--x);align-self:center}
+.me dl{margin:56px 0 32px}.me dl div{padding:18px 0 22px}
+.me dt{font-size:clamp(36px,3.6vw,58px)}
+}
+</style>
+<section class="me" id="katia">
+<div class="ph"><img src="img/katia.jpg" width="1400" height="2100" alt="Катя в білій сорочці" loading="lazy"></div>
+<div class="in">
+<h2>привіт,<br>я Катя</h2>
+<dl>
+<div><dt data-n="8">8</dt><dd>років роблю перманент</dd></div>
+<div><dt data-n="7000" data-s="+">7000+</dt><dd>клієнтів</dd></div>
+<div><dt data-n="3">3</dt><dd>місце на IBV 2021</dd></div>
+<div><dt data-n="2026">2026</dt><dd>demo speaker на Worlds, Кіпр</dd></div>
+</dl>
+<p>тут 5 неочевидних порад для тих, хто тільки починає</p>
+</div>
+</section>
+
+<style>
+.tip{padding:calc(78*var(--u)) var(--x) calc(150*var(--u))}
+.tip .top{margin-bottom:calc(100*var(--u))}
+.t1 h2{font-size:calc(104*var(--u))}
+.duo{position:relative;margin:calc(100*var(--u)) 0 calc(130*var(--u)) calc(-1*var(--x));aspect-ratio:1008/1230}
+.duo div{position:absolute;overflow:hidden}
+.duo .a{left:0;top:0;width:75.4%;aspect-ratio:760/980}.duo .c{right:0;bottom:0;width:44.4%;aspect-ratio:448/420}
+.js .duo .c{transform:translateX(130%);transition:transform 1.1s .35s cubic-bezier(.2,.8,.15,1)}
+.js .duo.on .c{transform:none}
+@media(min-width:800px){
+.tip{padding:48px var(--x) 96px}
+.tip .top{margin-bottom:64px}
+.t1{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;grid-template-rows:auto auto 1fr}
+.t1 .top{grid-column:1/-1}
+.t1 h2{font-size:var(--h)}
+.t1 .duo{grid-column:1;grid-row:2/4;margin:0 0 0 calc(-1*var(--x));max-width:760px}
+.t1 h2,.t1 .txt{grid-column:2}
+.t1 .txt{align-self:end;max-width:30em;margin-top:56px}
+}
+</style>
+<section class="tip t1">
+<div class="top"><span>порада</span><span>[ 1 / 5 ]</span></div>
+<h2>колір у баночці<br>і колір на шкірі<br>різні</h2>
+<div class="duo" data-r><div class="a"><img src="img/kolir-banochky.jpg" width="1300" height="1676" alt="Катя тримає баночки пігменту" loading="lazy"></div><div class="c"><img src="img/kolir-guby.jpg" width="900" height="844" alt="Перманент губ одразу після процедури" loading="lazy"></div></div>
+<div class="txt"><p>виробник робить відтінок так, щоб він став таким, як в описі, вже під шарами шкіри</p></div>
+</section>
+
+<style>
+.t2{background:#000;color:#fff;transition:background 1s,color 1s}
+.js .t2:not(.on){background:#fff;color:#000}
+.t2 .ph{margin:calc(-22*var(--u)) calc(-1*var(--x)) calc(120*var(--u));aspect-ratio:1080/1010;overflow:hidden}
+.t2 h2{font-size:calc(128*var(--u));margin-bottom:calc(110*var(--u))}
+.js .t2 img{transition:transform 5s .3s cubic-bezier(.3,.1,.2,1);transform-origin:46% 46%}
+.js .t2.on img{transform:scale(1.18)}
+@media(min-width:800px){
+.t2{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;grid-template-rows:auto 1fr auto;min-height:100vh}
+.t2 .top{grid-column:1}
+.t2 .ph{grid-column:2;grid-row:1/4;margin:-48px calc(-1*var(--x)) -96px 0;aspect-ratio:auto;min-height:100vh}
+.t2 h2{font-size:var(--h);align-self:center;margin:0}
+}
+</style>
+<section class="tip t2" data-r>
+<div class="top"><span>порада</span><span>[ 2 / 5 ]</span></div>
+<div class="ph"><img src="img/pochatky-briv.jpg" width="1700" height="1590" alt="Брови крупно, видно початки" loading="lazy"></div>
+<h2>темно<br>ще не значить<br>якісно</h2>
+<div class="txt"><p>темним часто ховають огріхи</p><p>дивіться на рівномірність прокрасу і на початки. це найскладніша зона</p></div>
+</section>
+
+<style>
+.t3 h2 b{display:block;font-weight:400;font-size:calc(176*var(--u));letter-spacing:-.11em}
+.t3 h2{font-size:calc(70*var(--u));line-height:1}
+.t3 h2 span{display:block;margin-top:calc(46*var(--u))}
+.t3 .ph{margin:calc(120*var(--u)) calc(-1*var(--x)) calc(100*var(--u)) 13.4%;aspect-ratio:864/1240}
+.js .t3 .ph{transform:translateX(105%);transition:transform 1.2s cubic-bezier(.2,.8,.15,1)}
+.js .t3.on .ph{transform:none}
+@media(min-width:800px){
+.t3{display:grid;grid-template-columns:1fr 46%;grid-template-rows:auto 1fr auto;column-gap:6vw}
+.t3 .top{grid-column:1}
+.t3 .ph{grid-column:2;grid-row:1/4;margin:0 calc(-1*var(--x)) 0 0;aspect-ratio:4/5}
+.t3 h2{font-size:clamp(30px,3.1vw,52px);align-self:center}.t3 h2 b{font-size:clamp(76px,8.6vw,148px)}.t3 h2 span{margin-top:24px}
+.t3 .txt{max-width:28em}
+}
+</style>
+<section class="tip t3" data-r>
+<div class="top"><span>порада</span><span>[ 3 / 5 ]</span></div>
+<h2><b>видалити</b><span>завжди важче,<br>ніж зробити</span></h2>
+<div class="ph"><img src="img/vydalennia.jpg" width="1300" height="1866" alt="Клієнтка в захисних окулярах на видаленні" loading="lazy"></div>
+<div class="txt"><p>особливо якщо до вас там уже працювали різні майстри</p></div>
+</section>
+
+<style>
+.t4 .top{margin-bottom:calc(70*var(--u))}
+.t4 h2{display:grid;gap:calc(60*var(--u));font-size:calc(104*var(--u))}
+.row{display:flex;align-items:center;gap:calc(48*var(--u))}
+.row i{flex:none;font-style:normal;overflow:hidden}
+.row:nth-child(1) i{width:53.4%;aspect-ratio:500/330}.row:nth-child(2) i{width:67%;aspect-ratio:628/360;margin-left:auto}.row:nth-child(3) i{width:42.7%;aspect-ratio:1}
+.js .row{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.15,1)}
+.js .on .row{opacity:1;transform:none}.js .on .row:nth-child(2){transition-delay:.3s}.js .on .row:nth-child(3){transition-delay:.6s}
+.t4 .sum{font-weight:400;font-size:calc(84*var(--u));line-height:1;letter-spacing:-.105em;word-spacing:-.2em;color:var(--b);margin:calc(90*var(--u)) 0 calc(56*var(--u))}
+@media(min-width:800px){
+.t4{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw}
+.t4 .top{grid-column:1/-1;margin-bottom:56px}
+.t4 h2{gap:28px;font-size:clamp(40px,4.6vw,78px)}.row{gap:28px}
+.t4{grid-template-rows:auto auto 1fr}.t4 h2{grid-row:2/4}
+.t4 .sum{grid-column:2;font-size:clamp(34px,3.6vw,60px);margin:0 0 36px}
+.t4 .txt{grid-column:2;align-self:end;max-width:30em}
+}
+</style>
+<section class="tip t4">
+<div class="top"><span>порада</span><span>[ 4 / 5 ]</span></div>
+<h2 data-r>
+<span class="row"><i><img src="img/brovy.jpg" width="1000" height="660" alt="" loading="lazy"></i>брови,</span>
+<span class="row">губи<i><img src="img/guby.jpg" width="1200" height="688" alt="" loading="lazy"></i></span>
+<span class="row"><i><img src="img/oko.jpg" width="900" height="900" alt="" loading="lazy"></i>і стрілка</span>
+</h2>
+<p class="sum">це три різні техніки</p>
+<div class="txt"><p>за одне навчання все майже неможливо засвоїти</p><p>якщо викладач не радить спершу мати досвід у б’юті або починати максимум з 2 зон, подумайте двічі</p></div>
+</section>
+
+<style>
+.t5{background:var(--b);color:#fff}
+.t5 .ph{margin:calc(100*var(--u)) calc(-1*var(--x)) calc(90*var(--u));aspect-ratio:1080/860}
+.t5 ul{list-style:none;display:grid;gap:calc(24*var(--u));margin-top:calc(70*var(--u))}
+.t5 li{background:#fff;color:var(--b);padding:.75em .8em .85em}
+@media(min-width:800px){
+.t5{display:grid;grid-template-columns:52% 1fr;column-gap:6vw;grid-template-rows:auto 1fr auto auto;min-height:100vh}
+.t5 .top{grid-column:2}.t5 h2{grid-column:2;align-self:center}
+.t5 .ph{grid-column:1;grid-row:1/5;margin:-48px 0 -96px calc(-1*var(--x));aspect-ratio:auto;min-height:100vh}
+.t5 .txt,.t5 ul{grid-column:2}.t5 ul{gap:10px;margin-top:32px}
+}
+</style>
+<section class="tip t5">
+<div class="top"><span>порада</span><span>[ 5 / 5 ]</span></div>
+<h2>гігієна<br>не вміщується<br>у два слова</h2>
+<div class="ph"><img src="img/robota.jpg" width="1400" height="1115" alt="Робота апаратом у рукавичках" loading="lazy"></div>
+<div class="txt"><p>антисептика, простирадла і шапочки замало. є багато моментів, які можуть нашкодити клієнтці</p></div>
+</section>
+
+<style>
+.ck h2+p{margin:calc(44*var(--u)) 0 calc(76*var(--u))}
+.ck ul{list-style:none;border-bottom:1px solid #000}
+.ck li{border-top:1px solid #000}
+.ck label{display:grid;grid-template-columns:calc(112*var(--u)) 1fr;gap:calc(58*var(--u));align-items:center;min-height:calc(230*var(--u));padding:calc(40*var(--u)) 0;cursor:pointer;font-weight:400;font-size:max(17px,calc(50*var(--u)));line-height:1.2;letter-spacing:-.08em;-webkit-tap-highlight-color:transparent}
+.ck input{appearance:none;-webkit-appearance:none;margin:0;width:100%;aspect-ratio:1;border:1px solid #000;background:linear-gradient(var(--b),var(--b)) 50% 100%/100% 0 no-repeat #fff;cursor:pointer;transition:background-size .35s cubic-bezier(.2,.8,.15,1)}
+.ck input:checked{background-size:100% 100%;border-color:var(--b)}
+.ck .hint{margin-top:calc(60*var(--u))}
+@media(min-width:800px){
+.ck{display:grid;grid-template-columns:1fr 1fr;column-gap:6vw;grid-template-rows:auto auto auto 1fr}
+.ck .top{grid-column:1/-1}.ck ul{grid-column:2;grid-row:2/5}.ck h2+p{margin:28px 0}.ck .hint{align-self:end;margin:0}
+.ck label{grid-template-columns:44px 1fr;gap:28px;min-height:104px;padding:20px 0;font-size:clamp(19px,1.7vw,26px)}
+}
+</style>
+<section class="tip ck" id="check">
+<div class="top"><span>чек-лист</span><span id="cnt" aria-live="polite">[ 0 / 5 ]</span></div>
+<h2>перевірте себе</h2>
+<p>перед тим як платити за навчання</p>
+<ul>
+<li><label><input type="checkbox" id="c1"><span>знаю, чому колір у баночці і на шкірі різний</span></label></li>
+<li><label><input type="checkbox" id="c2"><span>дивлюсь на рівномірність і на початки</span></label></li>
+<li><label><input type="checkbox" id="c3"><span>пам’ятаю, що видалити важче, ніж зробити</span></label></li>
+<li><label><input type="checkbox" id="c4"><span>починаю з 1 або 2 зон</span></label></li>
+<li><label><input type="checkbox" id="c5"><span>питаю викладача про гігієну</span></label></li>
+</ul>
+<p class="hint">тисніть на квадратик біля того, що вже знаєте</p>
+</section>
+
+<style>
+.of .ph{aspect-ratio:1080/1200}
+.of .in{display:grid;padding:calc(70*var(--u)) var(--x) calc(100*var(--u))}
+.of h2{font-size:calc(128*var(--u));margin:calc(56*var(--u)) 0 calc(90*var(--u))}
+.of .price{margin:calc(120*var(--u)) 0 calc(80*var(--u))}
+@media(min-width:800px){
+.of{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.of .ph{aspect-ratio:auto;height:100%;min-height:100vh}
+.of .in{align-content:center;padding:80px var(--x)}
+.of h2{font-size:var(--h);margin:28px 0 44px}.of .txt{max-width:28em}.of .price{margin:56px 0 32px}
+}
+</style>
+<section class="of">
+<div class="ph"><img src="img/konsultatsiia.jpg" width="1500" height="1667" alt="Катя з пензлем" loading="lazy"></div>
+<div class="in">
+<div class="top"><span>онлайн консультація</span></div>
+<h2>є зона, яка<br>не виходить?</h2>
+<div class="txt"><p>обираєте одну зону, з якою складно. разом розбираємо техніку, колористику й ескіз</p></div>
+<p class="price b">4000 грн</p>
+<a class="btn" href="https://ig.me/m/kateme_pm">написати Каті в дірект</a>
+</div>
+</section>
+
+<style>
+.tr{background:var(--b);color:#fff;padding:calc(78*var(--u)) var(--x) calc(60*var(--u))}
+.tr h2{font-size:calc(118*var(--u));margin:calc(80*var(--u)) 0 calc(110*var(--u))}
+.tr .ph{margin:0 calc(-1*var(--x)) calc(100*var(--u)) 15.4%;aspect-ratio:864/980}
+.tr .price{margin:calc(110*var(--u)) 0 calc(80*var(--u))}
+.tr footer{display:flex;justify-content:space-between;margin-top:calc(130*var(--u));font-size:var(--small);letter-spacing:-.04em}
+.tr footer a{padding:.8em 0}
+@media(min-width:800px){
+.tr{display:grid;grid-template-columns:1fr 46%;column-gap:6vw;grid-template-rows:auto 1fr auto auto auto auto;padding:48px var(--x) 28px}
+.tr>*{grid-column:1}
+.tr .ph{grid-column:2;grid-row:1/6;margin:0 calc(-1*var(--x)) 0 0;aspect-ratio:auto;min-height:78vh}
+.tr h2{font-size:var(--h);align-self:center;margin:40px 0}.tr .txt{max-width:28em}.tr .price{margin:44px 0 28px}
+.tr footer{grid-column:1/-1;margin-top:48px}
+}
+</style>
+<section class="tr">
+<div class="top"><span>онлайн навчання</span></div>
+<h2>хочете вчитись<br>у мене?</h2>
+<div class="ph"><img src="img/posibnyk.jpg" width="1300" height="1474" alt="Посібник курсу в кабінеті" loading="lazy"></div>
+<div class="txt"><p>розповідаю все дуже детально і показую на моделі одну із зон</p></div>
+<p class="price">200 $</p>
+<a class="btn w" href="https://ig.me/m/kateme_pm">написати Каті в дірект</a>
+<footer><a href="https://www.instagram.com/kateme_pm/">@kateme_pm</a><a href="#top">[ нагору ]</a></footer>
+</section>
+
+<style>@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+<script>
+{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// поява блоків під час гортання
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');seen.unobserve(e.target)}}),{rootMargin:'0px 0px -30% 0px'});
+document.querySelectorAll('[data-r]').forEach(e=>calm?e.classList.add('on'):seen.observe(e));
+// цифри набігають від нуля
+const run=e=>{const n=+e.dataset.n,s=e.dataset.s||'',t0=performance.now(),d=n>100?1500:900;
+const f=t=>{const p=Math.min(1,(t-t0)/d);e.textContent=Math.round(n*(1-(1-p)**3))+(p===1?s:'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const nums=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);nums.unobserve(e.target)}}),{threshold:1});
+if(!calm)document.querySelectorAll('[data-n]').forEach(e=>nums.observe(e));
+// чек-лист
+const box=[...document.querySelectorAll('.ck input')],cnt=document.getElementById('cnt'),KEY='kateme-start';
+const show=()=>{cnt.textContent=`[ ${box.filter(b=>b.checked).length} / 5 ]`};
+try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');box.forEach(b=>{b.checked=v.includes(b.id)})}catch(e){}
+box.forEach(b=>b.addEventListener('change',()=>{show();try{localStorage.setItem(KEY,JSON.stringify(box.filter(b=>b.checked).map(b=>b.id)))}catch(e){}}));
+show();
+}
+</script>
+</body>
+</html>
